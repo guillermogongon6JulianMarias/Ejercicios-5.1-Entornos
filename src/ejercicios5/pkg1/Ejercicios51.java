@@ -15,6 +15,9 @@ public class Ejercicios51 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        
+        //Esto es un comentario.
+        System.out.println("Hola que pasa");
     }
     
 }
