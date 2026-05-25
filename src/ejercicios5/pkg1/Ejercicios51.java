@@ -17,6 +17,8 @@ public class Ejercicios51 {
         // TODO code application logic here
         
         //Esto es un comentario.
+        
+        //Este es un segundo comentario.
         System.out.println("Hola que pasa");
     }
     
