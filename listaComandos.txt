@@ -1,0 +1,34 @@
+git init
+git add .
+git commit -m "revision inicial"
+
+git add .
+git commit -m "Revisión 1"
+git add .
+git commit -m "Revisión 2"
+git add .
+git commit -m "Revisión 3"
+
+git log --oneline
+git diff a863edf HEAD
+git diff b8b4139 HEAD
+git diff 006b380 HEAD
+
+git add .gitignore
+git commit -m "Ignore build"
+git status
+
+git add .
+git commit -m "Adding command list"
+
+git add .
+git commit -m "Revisión clase"
+
+git log --oneline
+git checkout a863edf
+git branch
+
+git checkout master
+git remote add origin https://github.com/guillermogongon6JulianMarias/Ejercicios-5.1-Entornos
+git push -u origin master
+git pull

@@ -9,5 +9,9 @@ package ejercicios5.pkg1;
  * @author guillermo.gongon.6
  */
 public class ClaseNueva {
+<<<<<<< HEAD
     //Comentario rama2
+=======
+    //Comentario rama 1
+>>>>>>> rama1
 }
