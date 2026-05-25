@@ -9,5 +9,5 @@ package ejercicios5.pkg1;
  * @author guillermo.gongon.6
  */
 public class ClaseNueva {
-    
+    //Comentario rama2
 }
